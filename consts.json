@@ -1,0 +1,7 @@
+{
+    "subject_folders_path": "/Volumes/LaCie/datasets/EEG_Preprocessed_BIDS_ID/EEG_Preprocessed/",
+    "dataset_eeg_path": "/Volumes/LaCie/datasets/EEG_Preprocessed_BIDS_ID/EEG_Preprocessed/{sub}/{sub}_EC.set",
+    "dataset_fmri_path": "/Volumes/LaCie/datasets/MRI_Preprocessed_Derivetives/",
+    "fmri_subject_str": "{sub}/func/{sub}_ses-01_task-rest_acq-AP_run-01_MNI2mm.nii.gz",
+    "neo_path": "/Volumes/LaCie/datasets/Behavioural_Data_MPILMBB_LEMON/Emotion_and_Personality_Test_Battery_LEMON/NEO_FFI.csv"
+}

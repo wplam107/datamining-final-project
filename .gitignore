@@ -1,0 +1,9 @@
+# Cache
+/nilearn_cache/
+*.joblib
+
+# Data
+/processed_data/
+
+# VS Code settings
+.vscode/
